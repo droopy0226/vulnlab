@@ -11,16 +11,14 @@ jobs:
     runs-on: [self-hosted, Windows]
     defaults:
       run:
-        shell: powershell
+        shell: cmd
         working-directory: vulnlab
     steps:
       - uses: actions/checkout@v7
 
       - name: Levantar servicio
         run: |
-          New-Item -ItemType Directory -Force data | Out-Null
-          docker compose up -d --force-recreate
-          if ($LASTEXITCODE -ne 0) { throw "Docker no pudo iniciar el servicio" }
-          Start-Sleep -Seconds 10
-          Invoke-WebRequest http://127.0.0.1:8080/index.php -UseBasicParsing | Out-Null
-          Write-Host "Sitio disponible en http://127.0.0.1:8080"
+          if not exist data mkdir data
+          docker compose up -d --force-recreate || exit /b 1
+          curl.exe -fsS --retry 30 --retry-delay 2 --retry-all-errors -o NUL http://127.0.0.1:8080/index.php || exit /b 1
+          echo Sitio disponible en http://127.0.0.1:8080
