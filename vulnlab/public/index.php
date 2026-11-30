@@ -28,6 +28,7 @@ echo "<p class='error'>$error</p>";
 ?>
 <form method="post">
   <label>Usuario <input name="username"></label>
+  <!-- Esto es un comentario en HTML (ana:123456) -->
   <label>Contraseña <input type="password" name="password"></label>
   <button>Entrar</button>
 </form>
@@ -38,46 +39,3 @@ echo "<p class='error'>$error</p>";
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<<<<<<< HEAD
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<!-- Esto es un comentario en HTML (ana:123456) -->
-=======
-//CREDENCIALES ANA;123456789
->>>>>>> 5634facaca37b1e04f99e964f4f3b9fd8e720054
