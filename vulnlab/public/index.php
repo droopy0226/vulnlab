@@ -26,7 +26,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 top('Iniciar sesión');
 echo "<p class='error'>$error</p>";
 ?>
-<h1>Prueba</h1>
+<h3>Prueba</h3>
 <form method="post">
   <label>Usuario <input name="username"></label>
   
