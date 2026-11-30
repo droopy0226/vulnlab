@@ -30,9 +30,8 @@ echo "<p class='error'>$error</p>";
   <label>Usuario <input name="username"></label>
   
   <label>Contraseña <input type="password" name="password"></label>
-  <button>Entrar</button>
+  <button>Entrar</button><!-- Esto es un comentario en HTML (ana:123456) -->
 </form>
 <p><a href="register.php">Registrarse</a> · <a href="reset.php">Recuperar contraseña</a></p>
 <?php bottom();
 
-//<!-- Esto es un comentario en HTML (ana:123456) -->
