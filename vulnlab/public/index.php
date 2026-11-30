@@ -54,6 +54,7 @@ echo "<p class='error'>$error</p>";
 
 
 
+<<<<<<< HEAD
 
 
 
@@ -77,3 +78,6 @@ echo "<p class='error'>$error</p>";
 
 
 <!-- Esto es un comentario en HTML (ana:123456) -->
+=======
+//CREDENCIALES ANA;123456789
+>>>>>>> 5634facaca37b1e04f99e964f4f3b9fd8e720054
