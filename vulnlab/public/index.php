@@ -35,7 +35,4 @@ echo "<p class='error'>$error</p>";
 <p><a href="register.php">Registrarse</a> · <a href="reset.php">Recuperar contraseña</a></p>
 <?php bottom();
 
-
-
-
-
+<!-- Esto es un comentario en HTML (ana:123456) -->
