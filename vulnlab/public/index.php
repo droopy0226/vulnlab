@@ -35,4 +35,3 @@ echo "<p class='error'>$error</p>";
 </form>
 <p><a href="register.php">Registrarse</a> · <a href="reset.php">Recuperar contraseña</a></p>
 <?php bottom();
-
