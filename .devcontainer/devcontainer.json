@@ -1,1 +1,14 @@
-
+{
+  "name": "VulnLab",
+  "image": "mcr.microsoft.com/devcontainers/php:8.3",
+  "forwardPorts": [
+    8080
+  ],
+  "portsAttributes": {
+    "8080": {
+      "label": "VulnLab",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postStartCommand": "cd vulnlab && nohup php -S 0.0.0.0:8080 -t public > /tmp/php.log 2>&1 &"
+}
